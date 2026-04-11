@@ -19,7 +19,7 @@ load_dotenv()
 
 print("--- Script Starting ---")
 
-input_file = os.getenv("INPUT_FILE", "audio.mp3")
+input_file = os.getenv("INPUT_FILE", "input.mp3")
 output_file = os.getenv("OUTPUT_FILE", "audio_converted.wav")
 
 if os.path.exists(input_file):
